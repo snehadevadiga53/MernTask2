@@ -21,9 +21,10 @@ export default function Signin() {
 
   return (
     <div className="signup-container">
-      <h2 className="signup-title">Sign Up</h2>
+      
 
       <form className="signup-form" onSubmit={handleSignup}>
+      <h2 className="signup-title">Sign Up</h2>
         <input
           type="text"
           placeholder="Username"

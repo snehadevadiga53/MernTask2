@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
-import './Home.css'; // 👈 Import the CSS file
+import './Home.css'; 
 
 export default function Home() {
   const [user, setUser] = useState(null);
